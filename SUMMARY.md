@@ -25,6 +25,7 @@
 * [Sipariş](ekonomi/siparis.md)
 * [Takas](ekonomi/takas.md)
 * [Oyuncu mağazaları](ekonomi/oyuncu-magazalari.md)
+* [Pazar alanı](ekonomi/pazar-alani.md)
 
 ## Oyun
 
@@ -33,6 +34,7 @@
 * [Düello arenası](oyun/arena-duello.md)
 * [Kafa ve ödül avı](oyun/kafa-ve-odul-avi.md)
 * [Sıralama](oyun/siralama.md)
+* [Unvanlar](oyun/unvanlar.md)
 * [Kasalar](oyun/kasalar.md)
 * [Mezar](oyun/mezar.md)
 * [Etkinlikler](oyun/etkinlikler.md)
@@ -44,3 +46,4 @@
 * [Kurallar](topluluk/kurallar.md)
 * [Sık sorulan sorular](topluluk/sss.md)
 * [Discord](topluluk/discord.md)
+* [Discord hesap bağlama](topluluk/discord-baglanti.md)

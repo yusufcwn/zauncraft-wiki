@@ -22,6 +22,7 @@ Herkesin kullanabildiği komutlar. `<...>` zorunlu, `[...]` isteğe bağlı değ
 | `/bakiye` | Bakiyeni göster |
 | `/ode <oyuncu> <miktar>` | Para gönder |
 | `/siralama`, `/zenginler` | Sıralama menüsü: en zenginler, en çok oynayanlar, avcılar... (kafalı menü) |
+| `/unvan` | Şu anki unvan sahiplerini listele |
 | `/zauncoin`, `/zc` | ZaunCoin bakiyen |
 
 ## Alışveriş ve ticaret
@@ -44,6 +45,7 @@ Herkesin kullanabildiği komutlar. `<...>` zorunlu, `[...]` isteğe bağlı değ
 | `/takas <oyuncu>` | Güvenli takas isteği. `/takas kabul`, `/takas red`, `/takas para <miktar>` |
 | `/teslimat` | Günlük siparişler ve haftalık yarışma |
 | `/dukkan` | Oyuncu mağazası (QuickShop) |
+| `/pazaralani`, `/parsel` | Kiralık pazar alanı: parsel kirala, uzat, gez |
 
 ## Meslek, arena ve kasa
 
