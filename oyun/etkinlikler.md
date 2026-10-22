@@ -9,6 +9,7 @@ aktif etkinlik ekranın üstünde bir çubukla görünür.
 | **Çift Para Saati** | Cumartesi 20:00 (1 saat) | Pazara sattığın her eşyadan **2 kat** para kazanırsın |
 | **Boss Avı: Zaun Muhafızı** | Pazar 20:00 ve Perşembe 21:00 (en fazla 20 dk) | Haritada dev bir yaratık belirir, en çok hasar verenler ödül kazanır |
 | **Çift Görev Ödülü** | Çarşamba 21:00 (2 saat) | Tamamladığın [görevlerin](../ekonomi/gorevler.md) para ödülü **2 kat** olur |
+| **Hazine Avı** | Cuma 21:00 (en fazla 25 dk) | Haritada gömülü bir hazine sandığı belirir, ipuçlarıyla ilk bulan ödülü kazanır |
 
 Saatler Türkiye saatidir.
 
@@ -30,3 +31,9 @@ Günlük satış limitleri yine geçerlidir. [Altın Fırsat](../ekonomi/altin-f
 - Bossa hasarının en az %5'ini veren herkes **150$ katılım ödülü** alır.
 - 20 dakikada öldürülmezse boss kaçar ve ödül verilmez.
 - Anahtarlar sadece **çevrimiçi** oyunculara verilir.
+
+## Hazine avı
+- Haritada (spawn'dan 400-1800 blok uzakta) gömülü bir **hazine sandığı** belirir. Başlangıçta sadece **geniş bir alan** (yaklaşık 250 blok yarıçaplı) duyurulur.
+- Süre ilerledikçe ipucu daralır: ilk üçte bir **250 blok**, ikinci üçte bir **100 blok**, son üçte birde **tam koordinat** verilir.
+- Sandığa **ilk sağ tıklayan** oyuncu ödülü alır: **1.200$ + Savaşçı ve Madenci anahtarı + 8 elmas, 4 altın elma, 32 tecrübe şişesi**. Sandık kırılamaz, patlatılamaz.
+- 25 dakikada bulunmazsa sandık kaybolur.

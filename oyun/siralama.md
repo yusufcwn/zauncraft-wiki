@@ -12,6 +12,7 @@
 | En Çok Ölenler | Ölüm sayısı |
 | Balıkçılar | Tutulan balık sayısı |
 | Madenciler | Kırılan blok sayısı |
+| Düello Ustaları | Kazanılan düello sayısı |
 
 - Menünün ortasındaki kendi kafan **kendi sıranı** ve değerini gösterir.
 - Doğrudan bir kategoriyi açmak için: `/siralama bakiye`, `/siralama oynama`, `/siralama pvp`, `/siralama mob`, `/siralama olum`, `/siralama balik`, `/siralama kirilan`.
