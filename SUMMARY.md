@@ -35,6 +35,7 @@
 * [Sıralama](oyun/siralama.md)
 * [Kasalar](oyun/kasalar.md)
 * [Mezar](oyun/mezar.md)
+* [Etkinlikler](oyun/etkinlikler.md)
 * [Spawner ve özel aletler](oyun/spawner-ve-aletler.md)
 
 ## Topluluk

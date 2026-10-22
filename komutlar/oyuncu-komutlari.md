@@ -33,6 +33,7 @@ Herkesin kullanabildiği komutlar. `<...>` zorunlu, `[...]` isteğe bağlı değ
 | `/odul`, `/gunluk` | Günlük giriş ödülü ve 7 günlük seri |
 | `/oy` | Oy ver, para ve kasa anahtarı kazan |
 | `/gorev` | Günlük 3 görev ve haftalık görev |
+| `/etkinlik` | Etkinlik takvimi: çift para, çift görev, boss avı |
 | `/ihale`, `/ah` | Oyuncu ihalesi (satış ve açık artırma) |
 | `/ihale sat <fiyat> [bakiye\|zauncoin]` | Elindeki eşyayı sabit fiyatla sat |
 | `/ihale artirma <başlangıç> [hemen al]` | Elindeki eşyayı açık artırmaya koy |

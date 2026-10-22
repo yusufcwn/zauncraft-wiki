@@ -34,6 +34,8 @@ sıfırlanır. Bu sayede makine ve farm ile tek eşyadan sınırsız para kazan�
 
 Her hafta rastgele bir ürünün satış kazancı **2 katı** olur ([Altın Fırsat](altin-firsat.md)). /firsat ile bu haftanın ürününü gör.
 
+Cumartesi akşamları **Çift Para Saati** etkinliğinde tüm eşyaların satış kazancı 1 saat boyunca 2 katı olur ([Etkinlikler](../oyun/etkinlikler.md)).
+
 ## Rütbe bonusu
 
 **MVIP, ZVIP ve ZVIP+** rütbeleri pazara eşya satarken **%5 / %15 / %25 fazla** para alır ([VIP avantajları](../topluluk/rutbeler.md)).
