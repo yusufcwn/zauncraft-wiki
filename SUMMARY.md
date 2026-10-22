@@ -17,6 +17,7 @@
 * [Market](ekonomi/market.md)
 * [Altın Fırsat](ekonomi/altin-firsat.md)
 * [Günlük ödül](ekonomi/gunluk-odul.md)
+* [Oy ödülü](ekonomi/oy-odulu.md)
 * [Meslekler](ekonomi/meslekler.md)
 * [Teslimat](ekonomi/teslimat.md)
 * [İhale (açık artırma)](ekonomi/ihale.md)

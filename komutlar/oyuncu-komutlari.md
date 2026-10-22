@@ -31,6 +31,7 @@ Herkesin kullanabildiği komutlar. `<...>` zorunlu, `[...]` isteğe bağlı değ
 | `/market`, `/pazar` | Eşya sat, ZaunCoin mağazası |
 | `/firsat` | Bu haftanın Altın Fırsat ürünü (satışta 2x kazanç) |
 | `/odul`, `/gunluk` | Günlük giriş ödülü ve 7 günlük seri |
+| `/oy` | Oy ver, para ve kasa anahtarı kazan |
 | `/ihale`, `/ah` | Oyuncu ihalesi (satış ve açık artırma) |
 | `/ihale sat <fiyat> [bakiye\|zauncoin]` | Elindeki eşyayı sabit fiyatla sat |
 | `/ihale artirma <başlangıç> [hemen al]` | Elindeki eşyayı açık artırmaya koy |

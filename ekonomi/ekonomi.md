@@ -30,6 +30,7 @@ yapılması yasaktır, tespit edilen işlemler yetkililerce incelenir.
 | Meslekler | Günlük sınırlı | [Meslekler](meslekler.md) |
 | Market satışı | Eşya başına günlük limit; haftanın ürünü 2x | [Market](market.md), [Altın Fırsat](altin-firsat.md) |
 | Günlük ödül | Her gün giriş, 7 günlük seri | [Günlük ödül](gunluk-odul.md) |
+| Oy ödülü | Her oy 100$ + kasa anahtarı basamakları | [Oy ödülü](oy-odulu.md) |
 | Teslimat | Günlük 3 sipariş + haftalık yarışma (kasa anahtarı) | [Teslimat](teslimat.md) |
 | Oyuncu ticareti | Serbest piyasa | [İhale](ihale.md), [Sipariş](siparis.md), [Takas](takas.md) |
 | Kasalar | Rastgele ödül (anahtarlar Teslimat, Bakiye ya da ZaunCoin ile) | [Kasalar](../oyun/kasalar.md) |
