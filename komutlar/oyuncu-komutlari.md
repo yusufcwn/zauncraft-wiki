@@ -71,6 +71,7 @@ Herkesin kullanabildiği komutlar. `<...>` zorunlu, `[...]` isteğe bağlı değ
 | `/mail`, `/ignore <oyuncu>` | Mesaj bırak, oyuncuyu engelle |
 | `/afk`, `/list`, `/rules`, `/help` | AFK ol, çevrimiçi liste, kurallar, yardım |
 | `/voicechat` | Sesli sohbet ayarları |
+| `/discord` | Discord hesabını eşleştir (kod al), `/discord unlink` ile kaldır |
 
 {% hint style="info" %}
 `/sell`, `/worth` ve `/tpr` gibi bazı varsayılan komutlar bilerek kapalıdır; yerlerine yukarıdaki sunucuya özel
