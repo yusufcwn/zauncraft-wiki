@@ -32,6 +32,7 @@
 * [Düello arenası](oyun/arena-duello.md)
 * [Sıralama](oyun/siralama.md)
 * [Kasalar](oyun/kasalar.md)
+* [Mezar](oyun/mezar.md)
 * [Spawner ve özel aletler](oyun/spawner-ve-aletler.md)
 
 ## Topluluk

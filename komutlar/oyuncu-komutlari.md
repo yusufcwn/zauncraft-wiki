@@ -51,6 +51,7 @@ Herkesin kullanabildiği komutlar. `<...>` zorunlu, `[...]` isteğe bağlı değ
 | `/duello <oyuncu> [miktar]` | Düello isteği (bahisli ya da bahissiz) |
 | `/izle <oyuncu>` | Süren bir düelloyu izle |
 | `/keys` | Kaç kasa anahtarın olduğunu göster (kasalar lobidedir, anahtarla sağ tıkla) |
+| `/mezar` | Ölüm mezarların: `/mezar list` ile koordinatlarını gör |
 
 ## Diğer
 
