@@ -30,6 +30,7 @@
 * [Ev ve rastgele ışınlanma](oyun/ev-ve-rtp.md)
 * [Ender sandığı](oyun/ender-sandigi.md)
 * [Düello arenası](oyun/arena-duello.md)
+* [Kafa ve ödül avı](oyun/kafa-ve-odul-avi.md)
 * [Sıralama](oyun/siralama.md)
 * [Kasalar](oyun/kasalar.md)
 * [Mezar](oyun/mezar.md)
