@@ -39,5 +39,5 @@ prensibiyle tasarlanmıştır.
   [Teslimat](ekonomi/teslimat.md) • [İhale](ekonomi/ihale.md) • [Sipariş](ekonomi/siparis.md) • [Takas](ekonomi/takas.md) •
   [Oyuncu mağazaları](ekonomi/oyuncu-magazalari.md)
 - **Oyun:** [Ev ve RTP](oyun/ev-ve-rtp.md) • [Ender sandığı](oyun/ender-sandigi.md) •
-  [Sohbet oyunları](oyun/sohbet-oyunlari.md) • [Kasalar](oyun/kasalar.md) • [Spawner ve özel aletler](oyun/spawner-ve-aletler.md)
+  [Sohbet oyunları](oyun/sohbet-oyunlari.md) • [Mevsimler](oyun/mevsim.md) • [Kasalar](oyun/kasalar.md) • [Spawner ve özel aletler](oyun/spawner-ve-aletler.md)
 - **Topluluk:** [Rütbeler ve VIP](topluluk/rutbeler.md) • [Kurallar](topluluk/kurallar.md) • [SSS](topluluk/sss.md) • [Discord](topluluk/discord.md)
