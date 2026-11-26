@@ -37,6 +37,7 @@
 * [Unvanlar](oyun/unvanlar.md)
 * [Kozmetik](oyun/kozmetik.md)
 * [Sohbet oyunları](oyun/sohbet-oyunlari.md)
+* [Mevsimler](oyun/mevsim.md)
 * [Kasalar](oyun/kasalar.md)
 * [Mezar](oyun/mezar.md)
 * [Etkinlikler](oyun/etkinlikler.md)
