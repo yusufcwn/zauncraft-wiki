@@ -21,14 +21,14 @@ Bu rehber sürekli güncellenir. Bir şey eksik ya da yanlışsa Discord sunucum
 
 ## Sunucu hakkında
 
-ZaunCraft'ta PvP açıktır (lobi ve özel arena hariç) ve ekonomi "zengin olmak kolay olmasın, sıkmasın"
+ZaunCraft'ta PvP açıktır (lobi hariç) ve ekonomi "zengin olmak kolay olmasın, sıkmasın"
 prensibiyle tasarlanmıştır.
 
 | | |
 |---|---|
 | Oyun | Minecraft Java Edition (Bedrock destekli) |
 | Ekonomi | Bakiye ($) ve ZaunCoin |
-| Öne çıkanlar | Meslekler, ihale, sipariş, takas, teslimat, düello arenası, kasalar |
+| Öne çıkanlar | Meslekler, ihale, sipariş, takas, teslimat, sohbet oyunları, kasalar |
 | Sesli sohbet | Simple Voice Chat |
 | Topluluk | [Discord](topluluk/discord.md) |
 
@@ -38,6 +38,6 @@ prensibiyle tasarlanmıştır.
 - **Ekonomi:** [Bakiye ve ZaunCoin](ekonomi/ekonomi.md) • [Market](ekonomi/market.md) • [Altın Fırsat](ekonomi/altin-firsat.md) • [Meslekler](ekonomi/meslekler.md) •
   [Teslimat](ekonomi/teslimat.md) • [İhale](ekonomi/ihale.md) • [Sipariş](ekonomi/siparis.md) • [Takas](ekonomi/takas.md) •
   [Oyuncu mağazaları](ekonomi/oyuncu-magazalari.md)
-- **Oyun:** [Ev ve RTP](oyun/ev-ve-rtp.md) • [Ender sandığı](oyun/ender-sandigi.md) • [Düello arenası](oyun/arena-duello.md) •
-  [Kasalar](oyun/kasalar.md) • [Spawner ve özel aletler](oyun/spawner-ve-aletler.md)
+- **Oyun:** [Ev ve RTP](oyun/ev-ve-rtp.md) • [Ender sandığı](oyun/ender-sandigi.md) •
+  [Sohbet oyunları](oyun/sohbet-oyunlari.md) • [Kasalar](oyun/kasalar.md) • [Spawner ve özel aletler](oyun/spawner-ve-aletler.md)
 - **Topluluk:** [Rütbeler ve VIP](topluluk/rutbeler.md) • [Kurallar](topluluk/kurallar.md) • [SSS](topluluk/sss.md) • [Discord](topluluk/discord.md)

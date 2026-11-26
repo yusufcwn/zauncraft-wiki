@@ -19,7 +19,7 @@ Kuralları ihlal etmek uyarı, susturma ya da yasaklanma ile sonuçlanabilir. Oy
 6. **Hata (bug) istismarı** yasaktır; bir hata bulursan yetkililere bildir.
 7. Makine ve farm kullanımı serbesttir, ancak sunucuyu yavaşlatan aşırı yapılar (devasa mob kasaları vb.) kısıtlanabilir.
 8. Başkasının yapılarına izinsiz zarar vermek (grief) ve çalmak yasaktır. Arazi koruması olmadığı için bu kural **güvene** dayanır.
-9. PvP açıktır; ancak lobi ve özel arena dışında bile kovalamak ya da sürekli aynı oyuncuyu hedef almak taciz sayılır.
+9. PvP açıktır; ancak lobi dışında kovalamak ya da sürekli aynı oyuncuyu hedef almak taciz sayılır.
 
 ## Ekonomi
 

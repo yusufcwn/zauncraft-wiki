@@ -32,11 +32,11 @@
 
 * [Ev ve rastgele ışınlanma](oyun/ev-ve-rtp.md)
 * [Ender sandığı](oyun/ender-sandigi.md)
-* [Düello arenası](oyun/arena-duello.md)
 * [Kafa ve ödül avı](oyun/kafa-ve-odul-avi.md)
 * [Sıralama](oyun/siralama.md)
 * [Unvanlar](oyun/unvanlar.md)
 * [Kozmetik](oyun/kozmetik.md)
+* [Sohbet oyunları](oyun/sohbet-oyunlari.md)
 * [Kasalar](oyun/kasalar.md)
 * [Mezar](oyun/mezar.md)
 * [Etkinlikler](oyun/etkinlikler.md)

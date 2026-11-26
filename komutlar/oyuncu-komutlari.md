@@ -50,13 +50,11 @@ Herkesin kullanabildiği komutlar. `<...>` zorunlu, `[...]` isteğe bağlı değ
 | `/dukkan` | Oyuncu mağazası (QuickShop) |
 | `/pazaralani`, `/parsel` | Kiralık pazar alanı: parsel kirala, uzat, gez |
 
-## Meslek, arena ve kasa
+## Meslek ve kasa
 
 | Komut | Açıklama |
 |---|---|
 | `/meslek` | Meslek seç, bırak, istatistiklere bak |
-| `/duello <oyuncu> [miktar]` | Düello isteği (bahisli ya da bahissiz) |
-| `/izle <oyuncu>` | Süren bir düelloyu izle |
 | `/keys` | Kaç kasa anahtarın olduğunu göster (kasalar lobidedir, anahtarla sağ tıkla) |
 | `/mezar` | Ölüm mezarların: `/mezar list` ile koordinatlarını gör |
 | `/kafa`, `/odulkoy <oyuncu> <miktar>` | Kafa sat, ödül avı: oyuncunun başına ödül koy |

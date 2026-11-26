@@ -6,7 +6,7 @@
 - **Süre:** Mezar **10 dakika** durur. Süre dolarsa eşyalar **yere düşer** (kaybolmaz) ve herkes alabilir. Mezarın üstündeki yazı kalan süreyi gösterir.
 - Öldüğünde mezarının koordinatı sohbete yazılır. `/mezar list` ile mezarlarını görebilirsin.
 - Zırhların boş bir zırh slotuna otomatik takılır.
-- **Lobide ve arena dünyasında** mezar oluşmaz (düello ölümleri etkilenmez).
+- **Lobide** mezar oluşmaz.
 - ZVIP+ rütbesi ölünce seviyesini kaybetmez ([VIP avantajları](../topluluk/rutbeler.md)).
 
 {% hint style="info" %}

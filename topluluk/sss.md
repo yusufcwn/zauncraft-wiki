@@ -16,7 +16,7 @@ Hayır. ZaunCoin premium para birimidir ve oyunda kazanılmaz. Sunucu mağazası
 
 ## Eve ya da RTP'ye ışınlanamıyorum.
 Işınlanırken **3 saniye** kıpırdamadan beklemelisin, hasar almamalısın. Hasar aldıktan sonra **10 saniye** ışınlanma yapılamaz.
-RTP'de ayrıca **60 saniyelik** bekleme vardır. Lobide ve arena dünyasında ev kurulamaz.
+RTP'de ayrıca **60 saniyelik** bekleme vardır. Lobide ev kurulamaz.
 
 ## Eşyam nerede? (İhale / sipariş)
 Süresi dolan ya da iptal ettiğin ihale eşyaları **İhale > Bekleyen Eşyalar**'da, siparişine teslim edilenler

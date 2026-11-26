@@ -3,7 +3,7 @@
 Sunucuya ilk girdiğinde **lobiye** düşersin. Oradan şu adımları izle.
 
 ## 1) Ana menüyü aç
-`/menu` (ya da `/zaun`) komutu seni tüm sistemlere götüren ana menüyü açar: RTP, evler, pazar, teslimat, arena ve ayarlar.
+`/menu` (ya da `/zaun`) komutu seni tüm sistemlere götüren ana menüyü açar: RTP, evler, pazar, teslimat, sohbet oyunları ve ayarlar.
 
 ## 2) Haritaya ışınlan
 Lobide `/rtp` yaz (ya da menüden **RTP**'ye tıkla), **Rastgele Işınlan** düğmesine bas. Haritada rastgele, başka oyunculara
