@@ -9,7 +9,7 @@ Kalan süreyi görmek için `/mevsim` yaz. Nether ve End'de mevsim yoktur.
 | **İlkbahar** | Haritada rastgele **özel çiçekler** açar. Kırarsan rastgele bir **buff** (hız, acele, zıplama, güç...) kazanırsın. Kırılmayan çiçek 5 dakika sonra solar. Yağmurda ekinler daha hızlı büyür. |
 | **Yaz** | Geceleri doğal doğan canavarlar **daha güçlü** olur (can, hasar, hız). Yaz ürünleri (karpuz, kabak, şeker kamışı, kakao) daha hızlı büyür. |
 | **Sonbahar** | Yapraklardan **ekstra eşya** düşebilir (elma, çubuk, nadiren altın elma ve XP şişesi). Patates, pancar, havuç hızlı büyür. |
-| **Kış** | **Buğday, havuç, patates ve pancar büyümez.** Açıkta uzun kalırsan **üşürsün** (yavaşlarsın, yarım yarım can kaybedersin ama ölmezsin). Canavarlar nadiren **Kış Kristali** bırakır. |
+| **Kış** | **Buğday, havuç, patates, pancar, karpuz, kabak, meşale çiçeği ve sürahi bitkisi büyümez** (cehennem siğili, yosun, tatlı meyve ve bambu ise hızlı büyür). Açıkta uzun kalırsan **üşürsün** (yavaşlarsın, yarım yarım can kaybedersin ama ölmezsin). Canavarlar nadiren **Kış Kristali** bırakır. |
 
 ## Kışta nasıl ısınırım?
 - İçeri gir ya da **ateşin, kamp ateşinin, ocağın, lavın** yanına yaklaş. Soğuk sayacı hızla düşer.
@@ -19,7 +19,8 @@ Kalan süreyi görmek için `/mevsim` yaz. Nether ve End'de mevsim yoktur.
 ## Komutlar
 | Komut | Açıklama |
 |---|---|
-| `/mevsim` | Bulunduğun dünyanın mevsimini ve kalan süreyi göster |
+| `/mevsim` | **Mevsim menüsünü** aç: şu anki mevsim, kalan süre ve her mevsimin hızlı büyüyen ekinleri (mevsim ikonlarına tıklayıp diğer mevsimlere bak) |
+| `/mevsim bilgi` | Mevsimi ve kalan süreyi sohbette göster |
 | `/mevsim liste` | Tüm dünyaların mevsimlerini göster |
 
 ### Yetkililer için
