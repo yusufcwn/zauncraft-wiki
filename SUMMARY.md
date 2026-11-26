@@ -25,8 +25,7 @@
 * [İhale (açık artırma)](ekonomi/ihale.md)
 * [Sipariş](ekonomi/siparis.md)
 * [Takas](ekonomi/takas.md)
-* [Oyuncu mağazaları](ekonomi/oyuncu-magazalari.md)
-* [Pazar alanı](ekonomi/pazar-alani.md)
+* [Oyuncu pazarı](ekonomi/oyuncu-pazari.md)
 
 ## Oyun
 

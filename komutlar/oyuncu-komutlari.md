@@ -47,8 +47,7 @@ Herkesin kullanabildiği komutlar. `<...>` zorunlu, `[...]` isteğe bağlı değ
 | `/siparis ver <adet> <fiyat>` | Elindeki eşya için hızlı sipariş |
 | `/takas <oyuncu>` | Güvenli takas isteği. `/takas kabul`, `/takas red`, `/takas para <miktar>` |
 | `/teslimat` | Günlük siparişler ve haftalık yarışma |
-| `/dukkan` | Oyuncu mağazası (QuickShop) |
-| `/pazaralani`, `/parsel` | Kiralık pazar alanı: parsel kirala, uzat, gez |
+| `/tezgah`, `/dukkan` | Oyuncu pazarı: tezgah kur (`al`), pazarları gez, ürün ara (`ara`), pazarlarını yönet (`benim`) |
 
 ## Meslek ve kasa
 

@@ -1,7 +1,7 @@
 # Market
 
 `/market` (kısa yol `/pazar`) sunucu pazarını açar. Pazar **sadece satış** içindir: topladığın eşyaları sabit fiyattan
-sunucuya satarsın. Sunucudan eşya satın alınmaz (oyuncular birbirinden alışveriş yapar, bkz. [Oyuncu mağazaları](oyuncu-magazalari.md),
+sunucuya satarsın. Sunucudan eşya satın alınmaz (oyuncular birbirinden alışveriş yapar, bkz. [Oyuncu pazarı](oyuncu-pazari.md),
 [İhale](ihale.md)).
 
 ## Kategoriler

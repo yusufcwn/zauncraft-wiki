@@ -37,7 +37,7 @@ prensibiyle tasarlanmıştır.
 - **Başlangıç:** [Bağlantı](baslangic/nasil-baglanirim.md) • [İlk adımlar](baslangic/ilk-adimlar.md)
 - **Ekonomi:** [Bakiye ve ZaunCoin](ekonomi/ekonomi.md) • [Market](ekonomi/market.md) • [Altın Fırsat](ekonomi/altin-firsat.md) • [Meslekler](ekonomi/meslekler.md) •
   [Teslimat](ekonomi/teslimat.md) • [İhale](ekonomi/ihale.md) • [Sipariş](ekonomi/siparis.md) • [Takas](ekonomi/takas.md) •
-  [Oyuncu mağazaları](ekonomi/oyuncu-magazalari.md)
+  [Oyuncu pazarı](ekonomi/oyuncu-pazari.md)
 - **Oyun:** [Ev ve RTP](oyun/ev-ve-rtp.md) • [Ender sandığı](oyun/ender-sandigi.md) •
   [Sohbet oyunları](oyun/sohbet-oyunlari.md) • [Mevsimler](oyun/mevsim.md) • [Kasalar](oyun/kasalar.md) • [Spawner ve özel aletler](oyun/spawner-ve-aletler.md)
 - **Topluluk:** [Rütbeler ve VIP](topluluk/rutbeler.md) • [Kurallar](topluluk/kurallar.md) • [SSS](topluluk/sss.md) • [Discord](topluluk/discord.md)
