@@ -37,6 +37,7 @@
 * [Kozmetik](oyun/kozmetik.md)
 * [Sohbet oyunları](oyun/sohbet-oyunlari.md)
 * [Mevsimler](oyun/mevsim.md)
+* [Kış Tüccarı](oyun/kis-tuccari.md)
 * [Kasalar](oyun/kasalar.md)
 * [Mezar](oyun/mezar.md)
 * [Etkinlikler](oyun/etkinlikler.md)
